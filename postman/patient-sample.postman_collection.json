@@ -1,0 +1,146 @@
+{
+  "info": {
+    "_postman_id": "854c6be8-66e2-4055-9fcf-8faa433b2a98",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "45603656",
+    "_collection_link": "https://go.postman.co/collection/45603656-854c6be8-66e2-4055-9fcf-8faa433b2a98?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Patient",
+      "item": [
+        {
+          "name": "Create Patient",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"patient_id\": \"P002\",\n  \"patient_name\": \"John Doe\",\n  \"clinic_name\": \"City Clinic\",\n  \"doctor_name\": \"Dr. Smith\",\n  \"case_type\": \"Blood Test\",\n  \"contact_number\": \"9876543210\",\n  \"email\": \"john@example.com\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/patients",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "patients"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List Patient",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"patient_id\": \"P002\",\n  \"patient_name\": \"John Doe\",\n  \"clinic_name\": \"City Clinic\",\n  \"doctor_name\": \"Dr. Smith\",\n  \"case_type\": \"Blood Test\",\n  \"contact_number\": \"9876543210\",\n  \"email\": \"john@example.com\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/patients",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "patients"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get by Patient",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"patient_id\": \"P002\",\n  \"patient_name\": \"John Doe\",\n  \"clinic_name\": \"City Clinic\",\n  \"doctor_name\": \"Dr. Smith\",\n  \"case_type\": \"Blood Test\",\n  \"contact_number\": \"9876543210\",\n  \"email\": \"john@example.com\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/patients/P002",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "patients",
+                "P002"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Sample",
+      "item": [
+        {
+          "name": "Create Sample",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"sample_id\": \"S001\",\n  \"patient_id\": \"P001\",\n  \"barcode\": \"BAR12345\",\n  \"sample_type\": \"Blood\",\n  \"file_name\": \"report1.pdf\",\n  \"upload_status\": \"pending\",\n  \"sample_status\": \"collected\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/samples",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "samples"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List sample of patients",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "Update sample status",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
